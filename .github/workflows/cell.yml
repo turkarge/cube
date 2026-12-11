@@ -5,6 +5,8 @@ permissions:
 jobs:
   reference:
     runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: experiments/cell:experiments/nexus
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
