@@ -12,3 +12,4 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s experiments/genesis -v
       - run: python -m unittest discover -s experiments/cell -v
+      - run: python -m unittest discover -s experiments/nexus -v
